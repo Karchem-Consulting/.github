@@ -23,7 +23,7 @@ Over time, we will add code to support a variety of lab informatics systems, inc
 
 | Repo | Description |
 | ------------- | ------------- |
-| [benchling-data-warehouse-query-example](https://github.com/Karchem-Consulting/benchling-data-warehouse-query-example) | Lightweight Python script and example SQL queries for pulling data directly from the Benchling data warehouse |
+| benchling-data-warehouse-query-example | Lightweight Python script and example SQL queries for pulling data directly from the Benchling data warehouse |
 
 
 
